@@ -136,6 +136,11 @@ describe('hcs-schemas', () => {
     assert.equal(schemas.bankReconciliation.transactionFields.PaidIn, Number);
   });
 
+  it('supplier has the CIS details ownership marker', () => {
+    assert.equal(schemas.supplier.fields.CISDetailsSetAt, Date);
+    assert.equal(schemas.supplier.fields.CISDetailsSetBy, String);
+  });
+
   it('supplier CISRate has enum constraint', () => {
     const cis = schemas.supplier.fields.CISRate;
     assert.deepEqual(cis.enum, [null, 0, 0.2, 0.3]);
