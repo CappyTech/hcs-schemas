@@ -2,6 +2,11 @@
 
 All notable changes to hcs-schemas will be documented here. Format follows [Keep a Changelog](https://keepachangelog.com/). Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [3.3.0] - 2026-12-07
+
+### Added
+- `supplier.CISDetailsSetAt` (Date) and `supplier.CISDetailsSetBy` (String): the platform's marker that someone set the supplier's CIS deduction rate and references by hand. While `CISDetailsSetAt` is set, sync adapters keep `WithholdingTaxRate` and `WithholdingTaxReferences` as they are. While it is empty, the accounting system's values fill them. Sync adapters never write the marker. Additive; existing documents without it behave as before.
+
 ## [3.2.0] - 2026-11-27
 
 ### Added
