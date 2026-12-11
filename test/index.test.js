@@ -159,4 +159,8 @@ describe('hcs-schemas', () => {
     }
     assert.equal(named.uuidField, schemas.uuidField);
   });
+
+  it('payrollEmployee carries the default pay multiplier (the hours or days put in a new pay run)', () => {
+    assert.equal(schemas.payrollEmployee.fields.PayAmountMultiplier, Number);
+  });
 });
