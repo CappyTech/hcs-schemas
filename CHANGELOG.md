@@ -2,6 +2,11 @@
 
 All notable changes to hcs-schemas will be documented here. Format follows [Keep a Changelog](https://keepachangelog.com/). Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [3.4.0] - 2026-12-11
+
+### Added
+- `payrollEmployee.PayAmountMultiplier` (Number): the default hours or days the payroll provider puts in a new pay run for this employee. Lets a consumer say what a not-yet-opened run will hold. Additive; existing documents without it read as unset.
+
 ## [3.3.0] - 2026-12-07
 
 ### Added
