@@ -28,6 +28,7 @@ import product from './lib/product.js';
 import purchaseOrder from './lib/purchaseOrder.js';
 import purchaseOrderCategory from './lib/purchaseOrderCategory.js';
 import quoteCategory from './lib/quoteCategory.js';
+import paymentMethod from './lib/paymentMethod.js';
 import currency from './lib/currency.js';
 import country from './lib/country.js';
 import accountingPeriod from './lib/accountingPeriod.js';
@@ -61,6 +62,7 @@ export {
   purchaseOrder,
   purchaseOrderCategory,
   quoteCategory,
+  paymentMethod,
   currency,
   country,
   accountingPeriod,
@@ -88,6 +90,7 @@ export default {
   purchaseOrder,
   purchaseOrderCategory,
   quoteCategory,
+  paymentMethod,
   currency,
   country,
   accountingPeriod,
