@@ -2,6 +2,11 @@
 
 All notable changes to hcs-schemas will be documented here. Format follows [Keep a Changelog](https://keepachangelog.com/). Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [3.5.0] - 2026-12-15
+
+### Added
+- `paymentMethod` entity (collection `paymentmethods`): `Id`, `Name` and `IsDefault` from KashFlow's `GET /paymentmethods/{type}`, plus `Type` (`invoice` or `purchase`). Unique on `Type` + `Id`. Invoice and purchase `PaymentLines[].Method` hold only this Id, so consumers can now show the method's name. Additive.
+
 ## [3.4.0] - 2026-12-11
 
 ### Added

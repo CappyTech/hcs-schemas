@@ -7,7 +7,7 @@ describe('hcs-schemas', () => {
     'customer', 'supplier', 'invoice', 'purchase',
     'quote', 'project', 'nominal', 'note', 'vatRate',
     'bankAccount', 'bankTransaction', 'bankReconciliation', 'journal', 'product',
-    'purchaseOrder', 'purchaseOrderCategory', 'quoteCategory',
+    'purchaseOrder', 'purchaseOrderCategory', 'quoteCategory', 'paymentMethod',
     'currency', 'country', 'accountingPeriod', 'vatReturn',
   ];
 
